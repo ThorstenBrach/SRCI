@@ -19,7 +19,7 @@
 The **Standard Robot Command Interface (SRCI)** lets a machine controller command an industrial or
 collaborative robot through one vendor-neutral interface. Instead of learning the programming
 language of every robot brand, you program the robot from your own application: a PLC program in
-TwinCAT or CODESYS, or a Python script. The robot controller runs an SRCI server from its vendor that
+TwinCAT or CODESYS, a Python script or a C++ program. The robot controller runs an SRCI server from its vendor that
 receives the commands and executes them.
 
 This page is the entry point to an open implementation of the **client side** of SRCI, based on the
@@ -33,18 +33,19 @@ specification V1.5.9. More about SRCI: [PROFIBUS & PROFINET International – Ro
 | **[SRCI_CLIENT_PLC_DEV](https://github.com/ThorstenBrach/SRCI_CLIENT_PLC_DEV)** (private) | Development repository of the PLC library: TcUnit test suite with the SRCI SDK in the loop (unit, SDK and generated methodology tests of every function block) |
 | **[SRCI_CLIENT_PY](https://github.com/ThorstenBrach/SRCI_CLIENT_PY)** | The Python client `srci-client` (`import srci`): the same function blocks with the same names, for Python 3.12+ |
 | **[SRCI_CLIENT_PY_DEV](https://github.com/ThorstenBrach/SRCI_CLIENT_PY_DEV)** (private) | Development repository of the Python client: generators (PLC library to Python), tests against the specification and the SRCI SDK; contains SRCI_CLIENT_PY as a submodule |
-| **[SRCI_CLIENT_CPP](https://github.com/ThorstenBrach/SRCI_CLIENT_CPP)** (planned) | The C++ client library: generated from the PLC library like the Python client, same function blocks in C++ syntax |
+| **[SRCI_CLIENT_CPP](https://github.com/ThorstenBrach/SRCI_CLIENT_CPP)** | The C++ client library (C++17, Windows and Linux): generated from the PLC library, the same function blocks with the same names |
+| **[SRCI_CLIENT_CPP_DEV](https://github.com/ThorstenBrach/SRCI_CLIENT_CPP_DEV)** (private) | Development repository of the C++ client: comparison with the recorded tests of the Python client, tests against the SRCI SDK; contains SRCI_CLIENT_CPP as a submodule |
 | **[SRCI_CLIENT_CS](https://github.com/ThorstenBrach/SRCI_CLIENT_CS)** (planned) | The C# client library: generated from the PLC library like the Python client, same function blocks in C# syntax |
 | **[SRCI_CLIENT_PY_HMI](https://github.com/ThorstenBrach/SRCI_CLIENT_PY_HMI)** | Teach pendant in the browser (NiceGUI) on top of the Python client: switch on, jog, teach points, run programs |
-| **[SRCI_SERVER_BRIDGE_TCP_IP](https://github.com/ThorstenBrach/SRCI_SERVER_BRIDGE_TCP_IP)** | The PLC as TCP/IP bridge: forwards the SRCI telegrams between the Python client and a robot on PROFINET (TwinCAT and CODESYS) |
+| **[SRCI_SERVER_BRIDGE_TCP_IP](https://github.com/ThorstenBrach/SRCI_SERVER_BRIDGE_TCP_IP)** | The PLC as TCP/IP bridge: forwards the SRCI telegrams between the Python or C++ client and a robot on PROFINET (TwinCAT and CODESYS) |
 | **[SRCI_TEST_CASES](https://github.com/ThorstenBrach/SRCI_TEST_CASES)** (private) | Test case catalog: every test of both implementations with a stable ID, description and coverage |
-| **[Wiki](https://github.com/ThorstenBrach/SRCI/wiki)** | User manual for both implementations: setup, concepts, every function block, data types, examples |
+| **[Wiki](https://github.com/ThorstenBrach/SRCI/wiki)** | User manual of the PLC library and the Python client, the function blocks are the same in C++: setup, concepts, every function block, data types, examples |
 
 ## How the parts fit together
 
 ```
- PLC program (TwinCAT / CODESYS)        Python script / SRCI_CLIENT_PY_HMI
-        │  SRCI_CLIENT_PLC                      │  SRCI_CLIENT_PY
+ PLC program (TwinCAT / CODESYS)        Python script / SRCI_CLIENT_PY_HMI / C++ program
+        │  SRCI_CLIENT_PLC                      │  SRCI_CLIENT_PY / SRCI_CLIENT_CPP
         │                                       │  TCP/IP
         │                         SRCI_SERVER_BRIDGE_TCP_IP (PLC)
         └──────────── PROFINET ─────────────────┘
@@ -52,15 +53,17 @@ specification V1.5.9. More about SRCI: [PROFIBUS & PROFINET International – Ro
                 Robot controller with SRCI server
 ```
 
-The PLC library is the reference (the master). The Python client is generated from it and uses
-the same function blocks, parameters and data types; the planned C++ and C# clients will be built
-the same way. Every page of the wiki applies to all of them.
+The PLC library is the reference (the master). The Python and C++ clients are generated from it and
+use the same function blocks, parameters and data types; the planned C# client will be built the
+same way. Every page of the wiki applies to all of them.
 
 ## Quality
 
 * Every function block is tested against the SRCI SDK simulator ("SDK in the loop"): about 3,750
   TcUnit tests for the PLC library and the same test cases in Python.
-* Findings are fixed in both implementations and listed in the changelogs (`ST-FIX Fnn`).
+* The C++ client is compared with the recorded tests of the Python client: outputs, logs and telegrams
+  must be identical.
+* Findings are fixed in all implementations and listed in the changelogs (`ST-FIX Fnn`).
 * The Core profile has been run with robots of several manufacturers; see the wiki page
   *Robot specific information*.
 
