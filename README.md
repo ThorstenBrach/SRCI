@@ -1,5 +1,5 @@
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](#license)
-![SRCI V1.5.9](https://img.shields.io/badge/SRCI_specification-V1.5.9-informational)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+![Platforms](https://img.shields.io/badge/platforms-TwinCAT_%7C_CODESYS_%7C_Python_%7C_C%2B%2B-lightgrey)
 [![Documentation: Wiki](https://img.shields.io/badge/documentation-wiki-2ea44f?logo=github)](https://github.com/ThorstenBrach/SRCI/wiki)
 
 # Standard Robot Command Interface (SRCI) – open client implementations
