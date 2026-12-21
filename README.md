@@ -4,13 +4,6 @@
 
 # Standard Robot Command Interface (SRCI) – open client implementations
 
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/ThorstenBrach/SRCI/images/SRCI_Wordmark_dark.png">
-    <img src="https://raw.githubusercontent.com/wiki/ThorstenBrach/SRCI/images/SRCI_Wordmark_light.png" width="470" alt="SRCI - Standard Robot Command Interface">
-  </picture>
-</p>
-
 > [!IMPORTANT]
 > **Looking for the PLC library?** Up to November 2026 this repository contained the IEC 61131-3
 > library. It now lives in **[SRCI_CLIENT_PLC](https://github.com/ThorstenBrach/SRCI_CLIENT_PLC)**, with all
@@ -21,6 +14,8 @@
 > git remote set-url origin https://github.com/ThorstenBrach/SRCI_CLIENT_PLC.git
 > ```
 
+<img src="https://raw.githubusercontent.com/wiki/ThorstenBrach/SRCI/images/SRCI_Logo.png" align="left" width="170" alt="SRCI">
+
 The **Standard Robot Command Interface (SRCI)** lets a machine controller command an industrial or
 collaborative robot through one vendor-neutral interface. Instead of learning the programming
 language of every robot brand, you program the robot from your own application: a PLC program in
@@ -29,6 +24,8 @@ receives the commands and executes them.
 
 This page is the entry point to an open implementation of the **client side** of SRCI, based on the
 specification V1.5.9. More about SRCI: [PROFIBUS & PROFINET International – Robotics / SRCI](https://www.profibus.com/technologies/robotics-srci)
+
+<br clear="all">
 
 ## Repositories
 
