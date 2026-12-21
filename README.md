@@ -38,6 +38,8 @@ specification V1.5.9. More about SRCI: [PROFIBUS & PROFINET International – Ro
 | **[SRCI_CLIENT_CPP](https://github.com/ThorstenBrach/SRCI_CLIENT_CPP)** | The C++ client library (C++17, Windows and Linux): generated from the PLC library, the same function blocks with the same names |
 | **[SRCI_CLIENT_CPP_DEV](https://github.com/ThorstenBrach/SRCI_CLIENT_CPP_DEV)** (private) | Development repository of the C++ client: comparison with the recorded tests of the Python client, tests against the SRCI SDK; contains SRCI_CLIENT_CPP as a submodule |
 | **[SRCI_CLIENT_CS](https://github.com/ThorstenBrach/SRCI_CLIENT_CS)** (planned) | The C# client library: generated from the PLC library like the Python client, same function blocks in C# syntax |
+| **SRCI_CLIENT_RUST** (planned) | The Rust client library: the same function blocks in Rust syntax |
+| **SRCI_CLIENT_RUST_DEV** (planned, private) | Development repository of the Rust client |
 | **[SRCI_CLIENT_PY_HMI](https://github.com/ThorstenBrach/SRCI_CLIENT_PY_HMI)** | Teach pendant in the browser (NiceGUI) on top of the Python client: switch on, jog, teach points, run programs |
 | **[SRCI_SERVER_BRIDGE_TCP_IP](https://github.com/ThorstenBrach/SRCI_SERVER_BRIDGE_TCP_IP)** | The PLC as TCP/IP bridge: forwards the SRCI telegrams between the Python or C++ client and a robot on PROFINET (TwinCAT and CODESYS) |
 | **[SRCI_TEST_CASES](https://github.com/ThorstenBrach/SRCI_TEST_CASES)** (private) | Test case catalog: every test of both implementations with a stable ID, description and coverage |
