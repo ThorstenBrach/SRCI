@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-label="A PLC is connected to the robot controller over PROFINET, a PC with Python, C++, C#, Rust or ROS 2 over the TCP/IP bridge or directly to RoboDK">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#475569"/></marker></defs>
+<rect x="1" y="1" width="958" height="398" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="150" y="36" text-anchor="middle" font-size="18" font-weight="600" fill="#0f172a">Client: your application</text>
+<text x="810" y="36" text-anchor="middle" font-size="18" font-weight="600" fill="#0f172a">Server: the robot</text>
+<rect x="20" y="70" width="260" height="100" rx="10" fill="#eff6ff" stroke="#60a5fa"/>
+<text x="150" y="115" text-anchor="middle" font-size="16" font-weight="600" fill="#1e3a8a">PLC</text>
+<text x="150" y="138" text-anchor="middle" font-size="13" fill="#334155">TwinCAT, CODESYS</text>
+<rect x="20" y="220" width="260" height="140" rx="10" fill="#eff6ff" stroke="#60a5fa"/>
+<text x="150" y="285" text-anchor="middle" font-size="16" font-weight="600" fill="#1e3a8a">PC</text>
+<text x="150" y="308" text-anchor="middle" font-size="13" fill="#334155">Python, C++, C#, Rust, ROS 2</text>
+<rect x="680" y="70" width="260" height="200" rx="10" fill="#f0fdf4" stroke="#4ade80"/>
+<text x="810" y="160" text-anchor="middle" font-size="16" font-weight="600" fill="#14532d">Robot controller</text>
+<text x="810" y="183" text-anchor="middle" font-size="13" fill="#334155">of the robot manufacturer</text>
+<rect x="680" y="300" width="260" height="60" rx="10" fill="#f0fdf4" stroke="#4ade80" stroke-dasharray="5 4"/>
+<text x="810" y="326" text-anchor="middle" font-size="16" font-weight="600" fill="#14532d">RoboDK</text>
+<text x="810" y="347" text-anchor="middle" font-size="13" fill="#334155">simulated robots, coming soon</text>
+<rect x="404" y="217" width="172" height="56" rx="8" fill="#fff7ed" stroke="#fb923c"/>
+<text x="490" y="241" text-anchor="middle" font-size="15" font-weight="600" fill="#7c2d12">TCP/IP bridge</text>
+<text x="490" y="260" text-anchor="middle" font-size="13" fill="#334155">in a PLC</text>
+<path d="M280 120 L677 120" stroke="#475569" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<text x="480" y="111" text-anchor="middle" font-size="13" fill="#334155">PROFINET</text>
+<path d="M280 245 L401 245" stroke="#475569" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<text x="340" y="236" text-anchor="middle" font-size="13" fill="#334155">TCP/IP</text>
+<path d="M576 245 L677 245" stroke="#475569" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<text x="626" y="236" text-anchor="middle" font-size="13" fill="#334155">PROFINET</text>
+<path d="M280 330 L677 330" stroke="#475569" stroke-width="2" fill="none" marker-end="url(#a)" stroke-dasharray="5 4"/>
+<text x="480" y="321" text-anchor="middle" font-size="13" fill="#334155">TCP/IP</text>
+</svg>
