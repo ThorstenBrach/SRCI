@@ -12,9 +12,9 @@
 <rect x="680" y="70" width="260" height="200" rx="10" fill="#0d2618" stroke="#22a052"/>
 <text x="810" y="160" text-anchor="middle" font-size="16" font-weight="600" fill="#bbf7d0">Robot controller</text>
 <text x="810" y="183" text-anchor="middle" font-size="13" fill="#b1bac4">of the robot manufacturer</text>
-<rect x="680" y="300" width="260" height="60" rx="10" fill="#0d2618" stroke="#22a052" stroke-dasharray="5 4"/>
+<rect x="680" y="300" width="260" height="60" rx="10" fill="#0d2618" stroke="#22a052"/>
 <text x="810" y="326" text-anchor="middle" font-size="16" font-weight="600" fill="#bbf7d0">RoboDK</text>
-<text x="810" y="347" text-anchor="middle" font-size="13" fill="#b1bac4">simulated robots, coming soon</text>
+<text x="810" y="347" text-anchor="middle" font-size="13" fill="#b1bac4">simulated robots</text>
 <rect x="404" y="217" width="172" height="56" rx="8" fill="#33200c" stroke="#d97706"/>
 <text x="490" y="241" text-anchor="middle" font-size="15" font-weight="600" fill="#fed7aa">TCP/IP bridge</text>
 <text x="490" y="260" text-anchor="middle" font-size="13" fill="#b1bac4">in a PLC</text>
@@ -24,6 +24,6 @@
 <text x="340" y="236" text-anchor="middle" font-size="13" fill="#b1bac4">TCP/IP</text>
 <path d="M576 245 L677 245" stroke="#8b949e" stroke-width="2" fill="none" marker-end="url(#a)"/>
 <text x="626" y="236" text-anchor="middle" font-size="13" fill="#b1bac4">PROFINET</text>
-<path d="M280 330 L677 330" stroke="#8b949e" stroke-width="2" fill="none" marker-end="url(#a)" stroke-dasharray="5 4"/>
+<path d="M280 330 L677 330" stroke="#8b949e" stroke-width="2" fill="none" marker-end="url(#a)"/>
 <text x="480" y="321" text-anchor="middle" font-size="13" fill="#b1bac4">TCP/IP</text>
 </svg>
